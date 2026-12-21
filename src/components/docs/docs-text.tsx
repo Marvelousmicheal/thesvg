@@ -14,7 +14,7 @@ export function DocsText({ k, fallback, values }: Readonly<{ k: string; fallback
   return (
     <>
       {text.split(TOKEN).map((part, i) => {
-        if (part.startsWith("`") && part.endsWith("`")) return <code key={i}>{part.slice(1, -1)}</code>;
+        if (part.startsWith("`") && part.endsWith("`")) return <code key={i} className="text-foreground">{part.slice(1, -1)}</code>;
         const link = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
         if (link) {
           const [, label, href] = link;
