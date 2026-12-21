@@ -383,7 +383,7 @@ export function Footer() {
                     height={20}
                     className="block dark:hidden"
                   />
-                  <span className="text-xs text-muted-foreground">glinr.com</span>
+                  <span className="text-xs text-foreground">glinr.com</span>
                 </a>
                 <span className="text-border/40">|</span>
                 <a
