@@ -38,7 +38,7 @@ function PackageBadge({ href, icon, label }: Readonly<{ href: string; icon: Reac
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center gap-1 rounded-full bg-muted/60 px-2 py-0.5 font-mono text-[11px] text-muted-foreground hover:text-foreground dark:bg-white/[0.04]"
+      className="inline-flex items-center gap-1 rounded-full bg-muted/60 px-2 py-0.5 font-mono text-[11px] text-muted-foreground hover:text-foreground dark:bg-white/[0.04] dark:text-neutral-400 dark:hover:text-foreground"
     >
       {icon}
       {label}
@@ -95,7 +95,7 @@ export default async function DocsGuidePage({ params }: Readonly<PageProps>) {
 
       {relatedFaq.length > 0 && (
         <div className="mt-10 border-t border-border/40 pt-6 dark:border-white/[0.06]">
-          <h2 className="mb-3 text-sm font-semibold text-muted-foreground"><T k="docs.ui.relatedQuestions" fallback="Related questions" /></h2>
+          <h2 className="mb-3 text-sm font-semibold text-muted-foreground dark:text-neutral-400"><T k="docs.ui.relatedQuestions" fallback="Related questions" /></h2>
           <div className="space-y-3">
             {relatedFaq.map((item) => (
               <details key={item.id} className="group rounded-lg border border-border/40 px-3 py-2 dark:border-white/[0.06]">
