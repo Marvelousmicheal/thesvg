@@ -401,10 +401,10 @@ export function Footer() {
 
           {/* Bottom bar */}
           <div className="mt-8 flex flex-col items-center gap-3 border-t border-border/40 pt-6 dark:border-white/[0.06] sm:flex-row sm:justify-between">
-            <p className="text-xs text-muted-foreground/70">
+            <p className="text-xs text-muted-foreground">
               &copy; {new Date().getFullYear()} GLINCKER. All rights reserved.
             </p>
-            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-muted-foreground/70">
+            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
               <span>
                 All brand logos and trademarks belong to their respective owners.{" "}
                 <a
