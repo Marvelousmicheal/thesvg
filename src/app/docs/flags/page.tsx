@@ -114,7 +114,7 @@ export default function FlagsDocsPage() {
         <h2 id="flags-usage" className="mb-3 text-lg font-semibold">
           <T k="docs.flags.usageTitle" fallback="Usage guide" />
         </h2>
-        <ol className="space-y-4 text-sm text-muted-foreground">
+        <ol className="space-y-4 text-sm text-muted-foreground dark:text-foreground/55">
           {USAGE_STEPS.map((step) => (
             <li key={step.id}>
               <span className="font-medium text-foreground">
