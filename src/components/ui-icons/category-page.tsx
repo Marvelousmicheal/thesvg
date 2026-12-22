@@ -21,7 +21,7 @@ export function CategoryPage({ domainId }: { domainId: string }) {
   if (!domain) return null;
   return (
     <div className="flex flex-col gap-4">
-      <nav aria-label={t("uikit.breadcrumb")} className="flex items-center gap-1.5 text-xs text-muted-foreground">
+      <nav aria-label={t("uikit.breadcrumb")} className="flex items-center gap-1.5 text-xs text-muted-foreground dark:text-neutral-400">
         <Link href="/ui" className="transition-colors hover:text-foreground">{t("nav.uiIcons")}</Link>
         <span aria-hidden>/</span>
         <Link href="/ui/categories" className="transition-colors hover:text-foreground">{t("nav.categories")}</Link>
