@@ -43,7 +43,7 @@ export function DocsPageFooter({ sourceFile, pageTitle }: Readonly<DocsPageFoote
           </span>
         ) : (
           <>
-            <span>{t("docs.ui.wasHelpful", { defaultValue: "Was this page helpful?" })}</span>
+            <span className="text-foreground/70">{t("docs.ui.wasHelpful", { defaultValue: "Was this page helpful?" })}</span>
             <button
               type="button"
               onClick={() => handleFeedback(true)}
