@@ -45,7 +45,7 @@ export function DocsToc({ items }: Readonly<{ items: DocsTocItem[] }>) {
       aria-label={t("docs.ui.onThisPage", { defaultValue: "On this page" })}
       className="sticky top-20 hidden h-fit w-48 shrink-0 xl:block"
     >
-      <p className="mb-2 px-2 text-[10px] font-semibold tracking-widest text-muted-foreground/60 uppercase">
+      <p className="mb-2 px-2 text-[10px] font-semibold tracking-widest text-foreground/70 uppercase">
         {t("docs.ui.onThisPage", { defaultValue: "On this page" })}
       </p>
       <div className="flex flex-col gap-0.5 border-l border-border/40 dark:border-white/[0.06]">
@@ -57,7 +57,7 @@ export function DocsToc({ items }: Readonly<{ items: DocsTocItem[] }>) {
               "-ml-px border-l px-3 py-1 text-xs transition-colors",
               active === item.id
                 ? "border-orange-500 font-medium text-foreground"
-                : "border-transparent text-muted-foreground hover:text-foreground"
+                : "border-transparent text-foreground/70 hover:text-foreground"
             )}
           >
             {item.labelKey ? t(item.labelKey, { defaultValue: item.label }) : item.label}
