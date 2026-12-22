@@ -264,7 +264,6 @@ export const IconCard = memo(function IconCard({
         onMouseEnter={handleHoverPrefetch}
         onTouchStart={handleHoverPrefetch}
         className="flex w-full flex-1 flex-col items-center rounded-t-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-        aria-label={t("icon.card.view", { title: icon.title })}
       >
         <div
           className="icon-preview-bg relative mx-1.5 mt-1.5 flex w-[calc(100%-0.75rem)] flex-1 items-center justify-center rounded-xl px-4 py-7 ring-1 ring-black/[0.05] ring-inset sm:px-5 sm:py-8 dark:ring-white/[0.06]"
