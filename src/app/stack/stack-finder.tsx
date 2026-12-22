@@ -137,7 +137,7 @@ export function StackFinder() {
           <button type="button" onClick={run} disabled={status === "loading"} className={BUTTON}>
             {status === "loading" ? "Finding logos..." : "Find logos"}
           </button>
-          <p className="text-xs text-muted-foreground">
+          <p className="text-xs text-foreground/70">
             Parsed and matched in your browser. Nothing is uploaded or logged.
           </p>
         </div>
