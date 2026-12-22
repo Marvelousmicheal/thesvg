@@ -86,7 +86,7 @@ export function PngExport({ currentPath, svgContent, slug, activeVariant }: PngE
               ) : (
                 <img
                   src={currentPath}
-                  alt={`${size}px`}
+                  alt=""
                   style={{ width: display, height: display }}
                   className="object-contain"
                 />
