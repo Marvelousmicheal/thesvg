@@ -22,7 +22,7 @@ export function DocsSidebar() {
       <div className="max-h-[calc(100vh-8rem)] space-y-6 overflow-y-auto pr-2 pb-8">
         {DOCS_NAV.map((group) => (
           <div key={group.title}>
-            <p className="mb-1.5 px-2 text-[10px] font-semibold tracking-widest text-muted-foreground/60 uppercase">
+            <p className="mb-1.5 px-2 text-[10px] font-semibold tracking-widest text-muted-foreground uppercase">
               {t(docsNavGroupKey(group.title), { defaultValue: group.title })}
             </p>
             <div className="flex flex-col gap-0.5">
