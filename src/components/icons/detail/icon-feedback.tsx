@@ -309,7 +309,7 @@ export function IconFeedback({ slug, title }: Readonly<{ slug: string; title: st
       <div className="surface-glass flex items-center gap-2 rounded-full border border-border px-3 py-2 shadow-[0_16px_40px_-12px_rgba(0,0,0,0.5),0_2px_8px_-2px_rgba(0,0,0,0.3)] dark:border-white/[0.14]">
         <span
           className={cn(
-            "hidden text-xs text-muted-foreground transition-opacity duration-200 ease-out sm:inline",
+            "hidden text-xs text-foreground/70 transition-opacity duration-200 ease-out sm:inline",
             "motion-reduce:transition-none",
             labelVisible ? "opacity-100" : "opacity-0",
           )}
