@@ -57,7 +57,10 @@ export function DocsCodeBlock({ snippet }: Readonly<{ snippet: DocsSnippet }>) {
         </button>
       </div>
       <div className="bg-zinc-950">
-        <pre className="overflow-auto p-4 font-mono text-[11px] leading-6 text-zinc-300">
+        <pre
+          tabIndex={0}
+          className="overflow-auto p-4 font-mono text-[11px] leading-6 text-zinc-300"
+        >
           <code className="block whitespace-pre">
             {snippet.format ? colorizeSnippet(snippet.code, snippet.format) : snippet.code}
           </code>
