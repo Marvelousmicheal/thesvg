@@ -134,6 +134,7 @@ export function BottomSheet({
   return createPortal(
     <div
       aria-hidden={!open}
+      inert={!open}
       className={cn(
         "fixed inset-0 z-50 transition-opacity",
         open ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0",
