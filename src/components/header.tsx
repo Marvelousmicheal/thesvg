@@ -52,7 +52,7 @@ const PLACEHOLDER_BRANDS = ["GitHub", "Stripe", "Figma", "Docker", "AWS Lambda",
 function SubmitButton() {
   const { t } = useT();
   return (
-    <Link href="/submit" className="group/submit relative" aria-label={t("header.submitAria")}>
+    <Link href="/submit" className="group/submit relative" aria-label={t("nav.submitIcon")}>
       <span className="relative inline-flex h-9 items-center gap-1.5 overflow-hidden rounded-lg bg-gradient-to-b from-orange-400 to-orange-600 px-3 text-xs font-semibold text-white shadow-[0_1px_3px_rgba(0,0,0,0.2),inset_0_1px_0_rgba(255,255,255,0.2)] transition-all duration-200 hover:from-orange-400 hover:to-orange-500 hover:shadow-[0_3px_12px_rgba(249,115,22,0.4),inset_0_1px_0_rgba(255,255,255,0.25)] active:scale-[0.97] active:shadow-[0_0px_1px_rgba(0,0,0,0.3),inset_0_2px_4px_rgba(0,0,0,0.1)] sm:h-8 sm:px-2.5 min-[1055px]:px-3.5">
         {/* Shimmer */}
         <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/15 to-transparent transition-transform duration-700 group-hover/submit:translate-x-full" />
@@ -514,7 +514,7 @@ export function Header({ collectionCounts, githubStars = null }: HeaderProps) {
                     <UiGlyph name="x" className="h-3.5 w-3.5" />
                   </button>
                 )}
-                <kbd className="hidden rounded border border-border/40 bg-muted/50 px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground/50 sm:inline-block dark:border-white/[0.06]">
+                <kbd className="hidden rounded border border-border/40 bg-muted/50 px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block dark:border-white/[0.06]">
                   {isMac ? "\u2318K" : "^K"}
                 </kbd>
               </div>
