@@ -38,7 +38,7 @@ export function JsDelivrButton({ slug, activeVariant, variants }: JsDelivrButton
         "flex h-9 shrink-0 items-center gap-1.5 rounded-lg border px-3 text-xs font-medium transition-all duration-150",
         copied
           ? "border-green-500/30 bg-green-500/10 text-green-600 dark:text-green-400"
-          : "border-border bg-card text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+          : "border-border bg-card text-muted-foreground dark:text-neutral-400 hover:bg-accent hover:text-accent-foreground"
       )}
     >
       {copied ? (
