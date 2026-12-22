@@ -221,7 +221,7 @@ export function SidebarNav({
         href="/viewer"
         active={pathname === "/viewer"}
         trailing={
-          <span className="rounded-full bg-muted/60 px-1.5 font-mono text-[9px] uppercase text-muted-foreground/70 dark:bg-white/[0.06]">
+          <span className="rounded-full bg-muted/60 px-1.5 font-mono text-[9px] uppercase text-foreground/70 dark:bg-white/[0.06]">
             {t("sidebar.new")}
           </span>
         }
