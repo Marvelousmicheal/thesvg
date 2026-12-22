@@ -1172,7 +1172,7 @@ export function HomeHero({
                       "rounded-full px-1.5 py-0.5 font-mono text-[11px] leading-none",
                       isActive
                         ? "bg-orange-500/25 text-foreground/80"
-                        : "bg-muted/70 text-muted-foreground/80 dark:bg-white/[0.06]",
+                        : "bg-muted/70 text-muted-foreground dark:bg-white/[0.06]",
                     )}
                   >
                     {col.count.toLocaleString()}
